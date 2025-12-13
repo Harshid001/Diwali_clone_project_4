@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lead Bank - BaaS Partner Platform</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>   .link-group {
+            color: #5b3fd1;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            padding: 15px 20px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+</style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo-wrap">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M12 2C6.477 2 2 6.477 2 12C2 17.523 6.477 22 12 22C17.523 22 22 17.523 22 12C22 6.477 17.523 2 12 2ZM8 10V14H16V10H8ZM6 12C6 8.686 8.686 6 12 6C15.314 6 18 8.686 18 12C18 15.314 15.314 18 12 18C8.686 18 6 15.314 6 12Z"
+            fill="currentColor" />
+        </svg>
+        <span class="logo-text">Lead</span>
+      </div>
+
+      <nav class="navbar">
+        <a href="#">BaaS Partner Platform</a>
+        <a href="#">Banking &#9660;</a>
+        <a href="#">About &#9660;</a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <button class="sign-btn" id="signinbtn">Sign in</button>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-content">
+      <h1>What's possible in banking.</h1>
+      <p>Build a better future with innovative, experience-driven banking.</p>
+
+      <div class="cta">
+        <a href="#" class="cta-item"><span class="icon">&#x2699;</span> Personal</a>
+        <a href="#" class="cta-item"><span class="icon">&#x26F7;</span> Business</a>
+      </div>
+
+      <a href="#" class="partner-link">BaaS Partner Platform &rarr;</a>
+    </div>
+
+    <div class="hero-image">
+      <div class="image-placeholder"></div>
+    </div>
+  </main>
+
+  <section class="founders">
+    <div class="container founders-grid">
+      <div class="founders-text">
+        <h2>For founders, by founders</h2>
+        <p>We know the barriers you're facing as a founder because we've been in your shoes.</p>
+        <p class="bold">Our deep fintech experience gives us unique insights and allows us to take a tech-inspired approach to solving banking problems.</p>
+        <p>Lead is your partner. Every step of the way.</p>
+      </div>
+
+      <div class="founders-img">
+        <img src="https://placehold.co/600x400/D1D5DB/1F2937?text=Founders+Shaking+Hands" alt="Founders shaking hands">
+      </div>
+    </div>
+  </section>
+
+  <section class="awards">
+    <div class="container awards-grid">
+      <!-- 8 award boxes (same content as before) -->
+      <!-- Example -->
+      <div class="award">
+        <img src="https://cdn.prod.website-files.com/6501e607684acb3475eb4959/67c0f11def1dc9461a672b6e_Award%20Laurels.svg" alt="">
+        <h3>CNBC</h3>
+        <ul>
+          <li>2025 Disruptors 50</li>
+          <li>2024 World's Top 250 Fintech Companies</li>
+          <li>2023 World's Top 200 Fintech Companies</li>
+        </ul>
+      </div>
+      <!-- (Repeat remaining awards) -->
+    </div>
+  </section>
+
+  <section class="team">
+    <div class="container">
+      <h2>Meet the team shaping the future of finance.</h2>
+      <img src="https://cdn.prod.website-files.com/6501e607684acb3475eb4959/653207b28b06260fbdfaff6d_meet_the_team%20(1).webp" alt="Team members">
+
+      <div class="team-grid">
+        <div class="team-card">
+          <h3>Committed to excellence</h3>
+          <p>Elevating the standards of banking requires excellence at every level.</p>
+          <a href="#">Open roles &rarr;</a>
+        </div>
+        <div class="team-card">
+          <h3>Dedicated to our community</h3>
+          <p>Committed to using our resources, time, and energy to make a positive impact on Kansas City.</p>
+          <a href="#">Our history &rarr;</a>
+        </div>
+        <div class="team-card">
+          <h3>Driven by experience</h3>
+          <p>Our growing team is inspired to discover how technology and creativity can make banking better.</p>
+          <a href="#">Meet our team &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+        
+        <div>
+        <div class="link-group" id="divider">
+            <a href="#business" class="link" onclick="handleLinkClick('Business')">Business</a>
+            <a href="#personal" class="link" onclick="handleLinkClick('Personal')">Personal</a>
+        </div>
+    </div>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- Columns: Business / Personal / BaaS / About / Contact -->
+      <div class="footer-col">
+        <h4>Business</h4>
+        <ul>
+          <li><a href="#">Checking</a></li>
+          <li><a href="#">Savings & Investment</a></li>
+          <li><a href="#">Loans</a></li>
+          <li><a href="#">Online education</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Personal</h4>
+        <ul>
+          <li><a href="#">Checking</a></li>
+          <li><a href="#">Investment savings</a></li>
+          <li><a href="#">Lending solutions</a></li>
+          <li><a href="#">Cards</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>BaaS</h4>
+        <ul>
+          <li><a href="#">Lending</a></li>
+          <li><a href="#">Transfers</a></li>
+          <li><a href="#">Accounts</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">Explore Lead</a></li>
+          <li><a href="#">Meet the team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>(866) 845-9545<br> client[at]lead.bank</p>
+
+        <h4>Banking locations</h4>
+        <p>Kansas City, MO<br>Lee's Summit, MO</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Lead Bank. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Your privacy rights</a>
+        <a href="#">Fraud protection</a>
+        <a href="#">Terms of use</a>
+        <a href="#">Ethics Hotline</a>
+        <a href="#">USA Patriot Act</a>
+        <a href="#">Sweeps Disclosure</a>
+      </div>
+      <div class="footer-legal">
+        <span>FDIC</span> | <span>Equal Housing Lender</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  let signinbtn = document.getElementById("signinbtn")
+  let name= document.getElementById("divider")
+
+  signinbtn.addEventListener('mouseenter', ()=>{ name.style.display = 'flex';
+    console.log('hover')
+  })
+  signinbtn.addEventListener('mouseleave', ()=> name.style.display = 'none')
+  </script>
+</body>
+</html>
